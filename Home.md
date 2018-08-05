@@ -6,3 +6,4 @@ Possible directions:
 * Add tags, title, authors, etc. to notes automatically
 * Support bibtex files from DBLP and ADS (pubs maybe gets confused by curly braces?)
 * Remote sync
+* Use `humanfriendly`, `crayons`, and `click`?
